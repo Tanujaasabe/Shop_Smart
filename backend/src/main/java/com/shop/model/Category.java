@@ -1,0 +1,5 @@
+package com.shop.model;
+
+public enum Category {
+    FOOD, GROCERY, GIFT, DAIRY, FRUITS_VEGETABLES, ICECREAM_COLDDRINK, CHOCOLATE_CAKE, CLOTHES
+}
